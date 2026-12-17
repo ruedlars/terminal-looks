@@ -23,8 +23,8 @@ Plan limits only appear on Pro and Max, after the first reply.
 ## Install
 
 ```powershell
-git clone <this repository>
-Copy-Item -Recurse <repository folder>\terminal-looks "$HOME\.claude\skills\"
+git clone https://github.com/ruedlars/terminal-looks
+Copy-Item -Recurse terminal-looks\terminal-looks "$HOME\.claude\skills\"
 ```
 
 Then ask Claude Code: `set up terminal-looks with the forest design`. It backs up your settings before changing them.
