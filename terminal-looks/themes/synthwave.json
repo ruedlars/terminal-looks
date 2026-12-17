@@ -1,0 +1,35 @@
+{
+  "claudeText": "#FF9DE2",
+  "icon": "/\\/\\",
+  "title": "N E O N   N I G H T   D R I V E",
+  "status": "tape loaded  > side A",
+  "tagline": "sun is down, engine is warm. where to?",
+  "gradient": ["#FF2E97", "#FF5E78", "#FF8C5A", "#FFB84C", "#FFE156"],
+  "colors": {
+    "good": "#2EF2C8", "ok": "#FFE156", "warn": "#FF8C5A", "bad": "#FF3355",
+    "muted": "#8A6FA8", "folder": "#2EF2C8", "icon": "#FF2E97",
+    "sun": "#FFB84C", "horizon": "#FF5E78", "grid": "#B14CFF"
+  },
+  "sky": [
+    "   .        .            +           .           .",
+    "         +          .           .          +",
+    "   ~ ~ ~        ~ ~ ~       ~ ~ ~       ~ ~ ~",
+    ""
+  ],
+  "art": [
+    "",
+    "{sun}     ▄▄▄▄▄",
+    "{sun}   ▄███████▄",
+    "{sun}  ███████████",
+    "{horizon}  ▀▀▀▀▀▀▀▀▀▀▀",
+    "{horizon}  ███████████",
+    "{horizon}   ▀▀▀▀▀▀▀▀▀",
+    "{horizon}    ▄▄▄▄▄▄▄",
+    "{icon}▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁",
+    "{grid}    ╱  │  ╲",
+    "{grid}───╱───┼───╲───",
+    "{grid}  ╱    │    ╲",
+    "{grid}─╱─────┼─────╲─",
+    "{grid}╱      │      ╲"
+  ]
+}

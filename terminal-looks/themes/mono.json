@@ -1,0 +1,13 @@
+{
+  "icon": ">>",
+  "title": "Q U I E T   M O D E",
+  "status": "",
+  "tagline": "ready when you are.",
+  "gradient": ["#F2F2F2", "#9A9A9A"],
+  "colors": {
+    "good": "#E6E6E6", "ok": "#BFBFBF", "warn": "#E0B060", "bad": "#E06060",
+    "muted": "#7A7A7A", "folder": "#BFBFBF", "icon": "#9A9A9A"
+  },
+  "sky": ["", "", "", ""],
+  "art": []
+}

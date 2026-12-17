@@ -1,0 +1,35 @@
+{
+  "claudeText": "#C7E8B0",
+  "icon": "^^^",
+  "title": "F O R E S T   C A B I N",
+  "status": "fire lit  > kettle on",
+  "tagline": "pull up a chair. what are we building today?",
+  "gradient": ["#D9F99D", "#86C97A", "#4FA97C", "#3E8E7E"],
+  "colors": {
+    "good": "#86C97A", "ok": "#E3C567", "warn": "#E09F5A", "bad": "#D9645A",
+    "muted": "#7E9080", "folder": "#8FBFA8", "icon": "#4FA97C",
+    "leaf": "#4FA97C", "trunk": "#9C7350", "moon": "#F1E9C0"
+  },
+  "sky": [
+    "      .           .        '          .         .",
+    "   '        .           .        .        '",
+    "    .      .       '        .       .       '",
+    ""
+  ],
+  "art": [
+    "{moon}           ▄▄",
+    "{moon}           ▀▀",
+    "{leaf}     ▲",
+    "{leaf}    ▲▲▲      ▲",
+    "{leaf}   ▲▲▲▲▲    ▲▲▲",
+    "{leaf}    ▲▲▲    ▲▲▲▲▲",
+    "{leaf}   ▲▲▲▲▲    ▲▲▲",
+    "{leaf}  ▲▲▲▲▲▲▲  ▲▲▲▲▲",
+    "{leaf}   ▲▲▲▲▲  ▲▲▲▲▲▲▲",
+    "{leaf}  ▲▲▲▲▲▲▲ ▲▲▲▲▲▲▲",
+    "{leaf} ▲▲▲▲▲▲▲▲▲  ▲▲▲",
+    "{trunk}     █       █",
+    "{trunk}     █       █",
+    "{muted}▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔"
+  ]
+}

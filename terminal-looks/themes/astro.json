@@ -1,0 +1,35 @@
+{
+  "claudeText": "#4ade80",
+  "icon": "<===>",
+  "title": "A S T R O   F L I G H T   D E C K",
+  "status": "mission control online  > all engines go",
+  "tagline": "type a prompt, navigator. the stars are listening.",
+  "gradient": ["#35E5FF", "#52C4FF", "#77A6FF", "#9C8CFF", "#B878FF", "#CF6FFF"],
+  "colors": {
+    "good": "#4ADE80", "ok": "#35E5FF", "warn": "#CF6FFF", "bad": "#FF5C5C",
+    "muted": "#7A84A0", "folder": "#77A6FF", "icon": "#CF6FFF",
+    "hull": "#CFD8F0", "glass": "#35E5FF", "flame": "#FF8A3C", "gold": "#FFD166"
+  },
+  "sky": [
+    "   .      *          .        .        *      .     +",
+    "      *        .        +      *         .      *",
+    "        .        *           .           +        .",
+    "    *         .         .       *      .     +"
+  ],
+  "art": [
+    "{hull}     ▲",
+    "{hull}    ╱ ╲",
+    "{hull}   ╱   ╲",
+    "{hull}  │     │",
+    "{hull}  │ {glass}(●){hull} │",
+    "{hull}  │     │",
+    "{hull}  │ {icon} A {hull} │",
+    "{icon} ╱{hull}│     │{icon}╲",
+    "{icon}╱ {hull}│     │{icon} ╲",
+    "{icon}▔▔{hull}└┬───┬┘{icon}▔▔",
+    "{flame}   ▓▓▓▓▓",
+    "{flame}   ▒{gold}▓▓▓{flame}▒",
+    "{gold}    ▒▓▒",
+    "{flame}     ░"
+  ]
+}

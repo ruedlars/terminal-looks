@@ -1,0 +1,30 @@
+{
+  "claudeText": "#FFB000",
+  "icon": "[>_]",
+  "title": "A M B E R   T E R M I N A L",
+  "status": "640K ok  > ready",
+  "tagline": "C:\\> awaiting input_",
+  "gradient": ["#FFD27A", "#FFB000", "#E08A00"],
+  "colors": {
+    "good": "#FFD27A", "ok": "#FFB000", "warn": "#E08A00", "bad": "#FF5C33",
+    "muted": "#9A7330", "folder": "#FFB000", "icon": "#E08A00",
+    "case": "#C9A66B", "screen": "#FFD27A"
+  },
+  "sky": ["", "", "", ""],
+  "art": [
+    "",
+    "{case} ┌───────────┐",
+    "{case} │ ┌───────┐ │",
+    "{case} │ │{screen}>_     {case}│ │",
+    "{case} │ │       │ │",
+    "{case} │ │       │ │",
+    "{case} │ └───────┘ │",
+    "{case} │       {screen}●{case}   │",
+    "{case} └────┬─┬────┘",
+    "{case}   ▄▄▄┴─┴▄▄▄",
+    "{case} ┌───────────┐",
+    "{case} │▪▪▪▪▪▪▪▪▪▪▪│",
+    "{case} │▪▪▄▄▄▄▄▄▪▪▪│",
+    "{case} └───────────┘"
+  ]
+}
