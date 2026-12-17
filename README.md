@@ -20,6 +20,30 @@ Plan limits only appear on Pro and Max, after the first reply.
 | `amber` | old amber monitor |
 | `mono` | greys, logo only |
 
+## Previews
+
+Drawn from the scripts' output with example numbers. Your terminal font will look a little different.
+
+### astro
+
+![astro design](docs/astro.png)
+
+### synthwave
+
+![synthwave design](docs/synthwave.png)
+
+### forest
+
+![forest design](docs/forest.png)
+
+### amber
+
+![amber design](docs/amber.png)
+
+### mono
+
+![mono design](docs/mono.png)
+
 ## Install
 
 ```powershell
